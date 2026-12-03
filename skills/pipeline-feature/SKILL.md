@@ -2,6 +2,7 @@
 name: pipeline-feature
 version: 1.0.0
 description: "Full feature development pipeline — plan, execute, critique, review, QA, ship, deploy. Chains autoplan, executing-plans, critique skills, review, qa, ship, and deploy into a single multi-stage workflow with quality gates between stages."
+disable-model-invocation: true
 ---
 
 # Pipeline: Feature Development

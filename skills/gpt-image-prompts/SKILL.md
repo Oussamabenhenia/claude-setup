@@ -1,6 +1,7 @@
 ---
 name: gpt-image-prompts
 description: "Search and browse 476+ curated GPT-Image-2 prompts across 5 categories. Use when creating image generation prompts, looking for visual style inspiration, or crafting prompts for OpenAI image generation API. Triggers on: 'image prompt', 'gpt image', 'image generation prompt', 'visual style prompt'."
+disable-model-invocation: true
 ---
 
 # GPT Image Prompt Library

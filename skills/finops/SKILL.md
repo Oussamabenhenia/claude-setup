@@ -7,6 +7,7 @@ description: |
   Key capabilities: A 30-day utilization rightsizing framework (highest ROI FinOps action), Savings Plan coverage ratio targets by environment, a monthly showback report template, budget alert thresholds at 50/80/90/100%, per-user cost modeling for pricing decisions, and a vendor negotiation playbook based on actual usage data.
   Ideal user/context: Cloud engineers, finance teams, DevOps leads, or founders managing AWS/GCP/Azure spend who want a repeatable process — not just a cost dashboard.
   Also for: Startup CTOs benchmarking infrastructure costs, SaaS companies building unit economics models, and teams migrating between cloud providers who need a cost comparison framework.
+disable-model-invocation: true
 ---
 
 # FinOps Skill

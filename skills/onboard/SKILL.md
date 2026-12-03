@@ -10,6 +10,7 @@ aliases:
   - setup-agency
   - get-started
   - first-run
+disable-model-invocation: true
 ---
 
 # /onboard — The Agency Onboarding

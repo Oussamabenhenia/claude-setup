@@ -3,6 +3,7 @@ name: dept-resume
 description: Read dept-state.md and spawn a Dept Head with a lean briefing. Department-operations parallel of /pd-resume.
 category: dept-ops
 version: 1.0.0
+disable-model-invocation: true
 ---
 
 # dept-resume

@@ -1,6 +1,7 @@
 ---
 name: netlify-cli-and-deploy
 description: Guide for using the Netlify CLI and deploying sites. Use when installing the CLI, linking sites, deploying (Git-based or manual), managing environment variables, or running local development. Covers netlify dev, netlify deploy, Git vs non-Git workflows, and environment variable management.
+disable-model-invocation: true
 ---
 
 # Netlify CLI and Deployment

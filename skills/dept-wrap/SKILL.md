@@ -3,6 +3,7 @@ name: dept-wrap
 description: Freeze department state at session end. Writes dept-state.md, updates member-roster.md, archives scratch files. Department-operations parallel of /save-state and semantic pair of /dept-resume.
 category: dept-ops
 version: 1.0.0
+disable-model-invocation: true
 ---
 
 # dept-wrap

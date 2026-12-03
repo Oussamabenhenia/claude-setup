@@ -17,6 +17,7 @@ description: 'Use before writing any code, scaffolding, or taking implementation
   on a vague or high-level request. Also for: scope reduction (unbundle); technical
   debt discussions where intent is unclear; spike investigations for high-uncertainty
   areas; onboarding new contributors to a codebase.'
+disable-model-invocation: true
 ---
 
 # Brainstorming Skill

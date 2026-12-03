@@ -17,6 +17,7 @@ description: >
   recommended fixes. Ideal for any developer who handles auth, payments, user data, or
   external APIs. Also useful for pre-commit hooks, CI security gates, and compliance-
   adjacent reviews (SOC2, GDPR) where attack surface must be documented.
+disable-model-invocation: true
 ---
 
 # Security Skill

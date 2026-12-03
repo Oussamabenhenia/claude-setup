@@ -1,3 +1,6 @@
+---
+disable-model-invocation: true
+---
 # task-store
 
 Structured task coordination backed by a local SQLite database. The task store is the source of truth for pipeline state — not conversation context.

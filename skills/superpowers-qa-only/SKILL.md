@@ -12,6 +12,7 @@ allowed-tools:
   - Bash
   - AskUserQuestion
   - WebSearch
+disable-model-invocation: true
 ---
 
 > **DEPRECATED** — use `/qa-only` instead. This skill is a legacy alias and will be removed in a future cleanup.

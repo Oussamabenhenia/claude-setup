@@ -4,6 +4,7 @@ description: >
   Use when asked to "land and deploy", "merge and ship", "deploy this PR", "merge to production",
   "ship to prod", or after /ship creates a PR. Picks up after /ship — verifies CI, merges PR,
   waits for deploy, runs canary checks, and produces a deploy report.
+disable-model-invocation: true
 ---
 
 > **DEPRECATED** — use `/land-and-deploy` instead. This skill is a legacy alias and will be removed in a future cleanup.

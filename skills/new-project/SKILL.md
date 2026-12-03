@@ -6,6 +6,7 @@ description: >
   project-scaffolder agent which creates all files and registries autonomously.
   Main session receives only a confirmation. Also triggers on: "tạo project mới",
   "scaffold project", "setup project and pd", "create pd".
+disable-model-invocation: true
 ---
 
 # /new-project

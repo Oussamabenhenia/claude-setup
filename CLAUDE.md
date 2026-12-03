@@ -30,6 +30,10 @@ Several sessions often work in parallel on the same working tree. After each com
 4. If on `main`, create a feature branch first. Merging into `main` happens only through a pull request the user asks for.
 5. Report the commit hash and branch (local, not pushed), and name other sessions' uncommitted files that were left alone.
 
+## Completion rule
+
+Once the requested artifact exists and passes necessary validation, report and stop. Do not add deliverables, appendices, memory writes or follow-up work unless asked.
+
 ## System governance: tool ownership
 
 The Agency and ECC are complementary. Each function has one authoritative owner.
@@ -65,6 +69,7 @@ Never add a hook or an instruction that duplicates or conflicts with an existing
 | Substantial project (requirements, design choices, trade-offs) | `rules/engineering-project-mode.md` for analysis and delivery |
 | Several independent workstreams or areas of expertise | `rules/agency-mode.md` (Project Director) |
 | Any mathematical problem | `rules/enit-mathematics-mode.md` |
+| Websites, UI design, 3D/WebGL, animation, motion, generative media | `rules/creative-development.md` (smallest skill set), inside the coding mode above |
 | User invokes `/start-project` or `/god-mode` | That skill's protocol |
 
 Ask questions only when missing information materially changes the result.

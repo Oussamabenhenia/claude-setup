@@ -10,6 +10,7 @@ metadata:
   source: "https://github.com/browser-use/browser-harness"
   install_path: "~/Developer/browser-harness"
   version: "0.1.0"
+disable-model-invocation: true
 ---
 
 # browser-harness

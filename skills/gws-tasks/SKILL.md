@@ -1,3 +1,6 @@
+---
+disable-model-invocation: true
+---
 # Google Workspace — Tasks
 
 Google Tasks management via `gws`.

@@ -5,6 +5,7 @@ version: 0.1.0
 category: operations
 description: Typed project incubator — guided ideation through graduation into buildable projects
 allowed-tools: [Read, Write, Glob, Grep, Edit, Bash, AskUserQuestion]
+disable-model-invocation: true
 ---
 
 <activation>

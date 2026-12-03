@@ -30,6 +30,7 @@ description: >
   (slide counts, pt sizes, word limits) are MEDIUM-confidence conventions from
   McKinsey/BCG/Bain practice — present as defaults with stated reasoning,
   never as hard gates that block work.
+disable-model-invocation: true
 ---
 
 # deck-narrative

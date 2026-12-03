@@ -5,6 +5,7 @@ description: >
   "protect this", "maximum safety", "prod safety", "production guard". Combines destructive
   command warnings and directory-scoped edit restrictions. Use for prod work, live systems,
   or when you want to prevent accidental modifications outside a scope.
+disable-model-invocation: true
 ---
 
 > **DEPRECATED** — use `/guard` instead. This skill is a legacy alias and will be removed in a future cleanup.

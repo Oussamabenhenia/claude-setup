@@ -16,6 +16,7 @@ description: >
   coordination who need a passive, always-on coordination layer. Also for on-call
   subagents that need to stay informed about cross-project activity without
   manually polling every room.
+disable-model-invocation: true
 ---
 
 # RoomManager Polling Cycle

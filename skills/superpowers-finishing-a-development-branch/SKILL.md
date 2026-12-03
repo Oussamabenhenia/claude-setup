@@ -16,6 +16,7 @@ description: 'Use when all tasks in a plan are complete — run the full ship pi
   readiness dashboard showing all gates before final verdict. Also for: landing single-commit
   hotfixes; shipping cleanup or refactor branches; promoting experimental branches
   to production-ready; managing the terminal step of any subagent-driven workflow.'
+disable-model-invocation: true
 ---
 
 # Ship — Finish and Publish

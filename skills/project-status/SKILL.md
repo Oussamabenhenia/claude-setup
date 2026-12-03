@@ -19,6 +19,7 @@ description: >
   Also for writing better commit messages (know the phase/status), assessing build
   health at a glance before running tests, and quickly comparing tech stacks across
   a portfolio.
+disable-model-invocation: true
 ---
 
 # Project Status — Instant Context

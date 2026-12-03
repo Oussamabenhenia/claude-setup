@@ -1,3 +1,6 @@
+---
+disable-model-invocation: true
+---
 # Google Workspace — Slides
 
 Google Slides read/write and batch updates via `gws`.

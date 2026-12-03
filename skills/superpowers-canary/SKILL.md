@@ -12,6 +12,7 @@ allowed-tools:
   - Glob
   - Bash
   - AskUserQuestion
+disable-model-invocation: true
 ---
 
 > **DEPRECATED** — use `/canary` instead. This skill is a legacy alias and will be removed in a future cleanup.

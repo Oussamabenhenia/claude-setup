@@ -1,3 +1,6 @@
+---
+disable-model-invocation: true
+---
 # Cache Components (Next.js 16+)
 
 Cache Components enable Partial Prerendering (PPR) — mix static, cached, and dynamic content in a single route.

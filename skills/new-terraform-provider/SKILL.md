@@ -5,6 +5,7 @@ license: MPL-2.0
 metadata:
   copyright: Copyright IBM Corp. 2026
   version: "0.0.1"
+disable-model-invocation: true
 ---
 
 To scaffold a new Terraform provider with Plugin Framework:

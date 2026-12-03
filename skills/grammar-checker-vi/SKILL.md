@@ -5,6 +5,7 @@ license: MIT
 metadata:
   language: vi
   version: "0.2.1"
+disable-model-invocation: true
 ---
 
 # Kiểm tra ngữ pháp tiếng Việt

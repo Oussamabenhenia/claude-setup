@@ -4,6 +4,7 @@ description: Comprehensive guide for working with HashiCorp Terraform Stacks. Us
 metadata:
   copyright: Copyright IBM Corp. 2026
   version: "0.0.1"
+disable-model-invocation: true
 ---
 
 # Terraform Stacks

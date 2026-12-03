@@ -5,6 +5,7 @@ description: >
   "sprint summary", "ship report", or proactively at the end of a work week or sprint.
   Analyzes commit history, work patterns, and code quality metrics with persistent history
   and trend tracking.
+disable-model-invocation: true
 ---
 
 > **DEPRECATED** — use `/retro` instead. This skill is a legacy alias and will be removed in a future cleanup.

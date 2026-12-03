@@ -1,3 +1,6 @@
+---
+disable-model-invocation: true
+---
 # MCP Server Development Guide
 
 ## Overview

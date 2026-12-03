@@ -6,6 +6,7 @@ description: >
   building or maintaining an editorial calendar; defining content pillars or themes for a niche or ICP;
   planning a content campaign (blog, video, podcast, social); auditing or repurposing existing long-form
   content; developing a content distribution or SEO strategy; or analyzing content performance.
+disable-model-invocation: true
 ---
 
 ## Content Strategy Framework

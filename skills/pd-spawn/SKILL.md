@@ -11,6 +11,7 @@ triggerPatterns:
   - "have {slug}-pd do"
   - "{slug}-pd, work on"
   - "{slug}-pd, can you"
+disable-model-invocation: true
 ---
 
 # PD Spawn Protocol

@@ -15,6 +15,7 @@ description: 'Use when multiple independent problems exist and sequential invest
   (frontend, API, database); concurrent spike tasks for a multi-component feature.
   Also for: parallel code review across multiple modules; simultaneous dependency
   updates in a monorepo; concurrent documentation writing for multiple components.'
+disable-model-invocation: true
 ---
 
 # Dispatching Parallel Agents

@@ -5,6 +5,7 @@ description: >
   "is this ambitious enough", "CEO review", or "founder review". CEO/founder-mode review
   of an implementation plan — finds the 10-star product, challenges premises, expands scope.
   Requires a plan file as input.
+disable-model-invocation: true
 ---
 
 > **DEPRECATED** — use `/plan-ceo-review` instead. This skill is a legacy alias and will be removed in a future cleanup.

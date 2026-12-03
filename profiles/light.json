@@ -1,0 +1,19 @@
+{
+  "autoMemoryEnabled": false,
+  "env": {
+    "SLASH_COMMAND_TOOL_CHAR_BUDGET": "8000"
+  },
+  "claudeMdExcludes": [
+    "**/rules/creative-development.md",
+    "**/rules/agency-mode.md",
+    "**/rules/engineering-project-mode.md"
+  ],
+  "enabledPlugins": {
+    "ecc@ecc": false,
+    "watch@claude-video": false,
+    "brag@brag": false,
+    "security-sweep@security-sweep-marketplace": false,
+    "cost-guardian@cost-guardian-marketplace": false,
+    "playwright@claude-plugins-official": false
+  }
+}

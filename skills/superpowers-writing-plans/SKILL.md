@@ -11,6 +11,7 @@ description: >
   execution on completion. Also for: decomposing large features into milestone sub-plans,
   aligning plan structure to existing project conventions, and handing off to a fresh agent
   with a complete, executable plan.
+disable-model-invocation: true
 ---
 
 

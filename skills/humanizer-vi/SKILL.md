@@ -7,6 +7,7 @@ metadata:
   version: "0.3.0"
   research: "2026-09-04 NotebookLM, 59 nguồn"
   based_on: "github:longhang2004/vietnamese-humanizer@611c6e9 (0.2.1)"
+disable-model-invocation: true
 ---
 
 # Humanizer tiếng Việt

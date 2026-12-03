@@ -5,6 +5,7 @@ description: >
   "check everything", "multi-review", or when you want to run CEO, design, and engineering
   reviews sequentially and surface taste decisions at a final gate. Orchestrates plan-ceo-review,
   plan-design-review, and plan-eng-review in sequence with a final approval gate.
+disable-model-invocation: true
 ---
 
 > **DEPRECATED** — use `/autoplan` instead. This skill is a legacy alias and will be removed in a future cleanup.

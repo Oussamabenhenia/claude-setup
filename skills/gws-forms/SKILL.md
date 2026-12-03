@@ -1,3 +1,6 @@
+---
+disable-model-invocation: true
+---
 # Google Workspace — Forms
 
 Google Forms creation, updates, and response collection via `gws`.

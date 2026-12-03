@@ -5,6 +5,7 @@ description: >
   and outputs a 6-field briefing. For multi-project resume, use /pd-resume instead.
   Invoke as /recall [slug] or when user says 'resume session', 'pick up where we left off'.
   SSOT for project paths is ~/.claude/memory/medium-term.md.
+disable-model-invocation: true
 ---
 
 # Recall

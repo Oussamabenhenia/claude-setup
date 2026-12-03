@@ -5,6 +5,7 @@ version: 1.0.0
 category: operations
 description: Health check for the Claude memory system — finds orphans, dead links, contradictions, stale entries, and missing cross-references
 allowed-tools: [Read, Write, Edit, Bash, Glob]
+disable-model-invocation: true
 ---
 
 # /lint-memory

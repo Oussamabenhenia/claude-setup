@@ -14,6 +14,7 @@ description: >
   check (skill-quality skips its own catalog registration), and idempotent re-rating of
   already-rated skills. Compare with skill-import (one-off conflict detection) and skill-creator
   (full creation pipeline that calls this skill automatically).
+disable-model-invocation: true
 ---
 
 # Skill Quality — Description Critic Gate

@@ -1,6 +1,7 @@
 ---
 name: superpowers-receiving-code-review
 description: "Use when receiving code review feedback \u2014 respond with technical rigor using a 6-step pattern: read without reacting, understand by restating, verify against actual codebase reality, evaluate technical soundness, respond with acknowledgment or reasoned pushback, and implement one item at a time with per-item testing. Purpose: Ensure every review suggestion is correct before implementing \u2014 avoid following orders from reviewers who lack full context, and avoid implementing what was requested without verifying it actually solves the problem. Key capabilities: Stop-on-unclear guardrail \u2014 if any item is unclear, stop completely until clarified; YAGNI check via grep for actual usage before adding features; per-source handling (human partner trusted after understanding, external reviewers evaluated not followed); technical pushback with evidence from working tests or code; GitHub inline comment thread replies to keep context with the code. When to trigger: after requesting-code-review and receiving feedback; when a human partner revises a PR with follow-up comments; when an external contributor or AI tool suggests changes; when reviewer opinions conflict with each other or the implementation plan; after any review round in a multi-reviewer PR; before implementing any suggestion that touches architecture, changes an API contract, or adds a new dependency. Also for: evaluating AI-generated review suggestions; handling staff engineer suggestions."
+disable-model-invocation: true
 ---
 
 

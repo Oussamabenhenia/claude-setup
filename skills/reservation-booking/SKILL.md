@@ -6,6 +6,7 @@ description: >
   Triggers when user asks to build a booking site, reservation system,
   appointment scheduler, appointment booking, slot booking, booking dashboard,
   or booking page with calendar.
+disable-model-invocation: true
 ---
 
 # Reservation/Booking System Agent

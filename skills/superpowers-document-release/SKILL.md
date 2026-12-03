@@ -13,6 +13,7 @@ allowed-tools:
   - Glob
   - Bash
   - AskUserQuestion
+disable-model-invocation: true
 ---
 
 > **DEPRECATED** — use `/document-release` instead. This skill is a legacy alias and will be removed in a future cleanup.

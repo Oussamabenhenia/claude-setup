@@ -3,6 +3,7 @@ name: svgl
 description: Fetch high-quality SVG logos for tech companies, frameworks, and tools from the SVGL API. Default tool for any icon or brand logo need in frontend projects. Supports icon + wordmark variants, light/dark mode, and 40 categories with 657+ logos.
 version: 1.0.0
 user-invocable: true
+disable-model-invocation: true
 ---
 
 # SVGL — SVG Logo Library

@@ -1,6 +1,7 @@
 ---
 name: legal-contract-review
 description: "Reviews NDAs, SaaS contracts, MSAs, DPAs, and other legal documents with clause-by-clause analysis, risk rating (green/yellow/red), and red flag detection. Covers liability caps, IP ownership, confidentiality terms, governing law, indemnification, auto-renewal, and GDPR/SOC2/CCPA compliance language. Escalates to a human immediately for unlimited liability, IP assignment, unfavorable jurisdiction, or regulatory compliance requirements. Best for founders and operators signing vendor agreements, SaaS contracts, or partnership deals who want a structured review without hiring a lawyer for every NDA. Also for: contract comparison baselines, redline drafting, and negotiation alternative language."
+disable-model-invocation: true
 ---
 
 # Legal Contract Review Skill

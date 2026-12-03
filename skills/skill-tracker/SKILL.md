@@ -24,6 +24,7 @@ allowed-tools:
   - Edit
   - Agent
   - AskUserQuestion
+disable-model-invocation: true
 ---
 
 # /skill-update — Skill Version Tracker & Auto-Updater

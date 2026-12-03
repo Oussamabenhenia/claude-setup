@@ -3,6 +3,7 @@ name: cult-ui
 description: Install animated shadcn-compatible components from the Cult UI registry. 75+ components across marketing, onboarding, buttons, cards, interactive elements, visual effects, and typography. Use when adding polished UI components to any shadcn/Next.js project.
 version: 1.0.0
 user-invocable: false
+disable-model-invocation: true
 ---
 
 # Cult UI — shadcn Component Registry

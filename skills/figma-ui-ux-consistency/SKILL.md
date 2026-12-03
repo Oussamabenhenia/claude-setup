@@ -10,6 +10,7 @@ description: |
   Also for re-auditing after significant feature growth, onboarding new designers, or before major
   releases. Delegates canvas operations to plugin sub-skills; owns phase sequencing and checkpoints.
   Complements ui-ux-pro-max and frontend skills.
+disable-model-invocation: true
 ---
 
 # Figma UI/UX Consistency — Orchestration Skill

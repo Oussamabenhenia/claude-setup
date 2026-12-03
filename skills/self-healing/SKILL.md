@@ -17,6 +17,7 @@ description: >
   Ideal for any developer who encounters errors mid-session and wants resolution without
   manual debugging. Also useful for automated CI pipelines, pre-deploy smoke tests, and
   as a first-response layer before filing a bug report.
+disable-model-invocation: true
 ---
 
 # Self-Healing Workflow Skill

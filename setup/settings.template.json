@@ -1,0 +1,55 @@
+{
+  "$comment": "Merged into <config dir>/settings.json by install.mjs. Keys you already have keep your value; missing keys are added; plugin, marketplace and env maps are merged key by key; hooks are added when their command is not already registered. {{CLAUDE_DIR}} becomes your config directory and {{NODE}} the node executable that ran the installer.",
+  "model": "opus",
+  "modelSettings": {
+    "claude-opus-5-5": { "effortLevel": "high" },
+    "claude-fable-5-2": { "effortLevel": "medium" }
+  },
+  "skillListingMaxDescChars": 300,
+  "skillListingBudgetFraction": 0.005,
+  "switchModelsOnFlag": true,
+  "autoUpdatesChannel": "latest",
+  "attribution": { "commit": "", "pr": "", "sessionUrl": false },
+  "env": {
+    "ECC_DISABLED_HOOKS": "stop:cost-tracker"
+  },
+  "enabledPlugins": {
+    "security-sweep@security-sweep-marketplace": true,
+    "context-mode@context-mode": true,
+    "watch@claude-video": true,
+    "cost-guardian@cost-guardian-marketplace": true,
+    "caveman@caveman": true,
+    "ecc@ecc": true,
+    "playwright@claude-plugins-official": true,
+    "brag@brag": true
+  },
+  "extraKnownMarketplaces": {
+    "security-sweep-marketplace": { "source": { "source": "github", "repo": "Onome-AJ/security-sweep-plugin" } },
+    "context-mode": { "source": { "source": "github", "repo": "mksglu/context-mode" } },
+    "claude-video": { "source": { "source": "github", "repo": "bradautomates/claude-video" } },
+    "cost-guardian-marketplace": { "source": { "source": "github", "repo": "Manavarya09/cost-guardian" } },
+    "caveman": { "source": { "source": "github", "repo": "JuliusBrussee/caveman" } },
+    "ecc": { "source": { "source": "git", "url": "https://github.com/affaan-m/ECC.git" } },
+    "brag": { "source": { "source": "github", "repo": "latent-spaces/brag" } }
+  },
+  "pluginConfigs": {
+    "ecc@ecc": { "options": { "hooks_enabled": true, "hook_profile": "minimal" } }
+  },
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          { "type": "command", "command": "\"{{NODE}}\" \"{{CLAUDE_DIR}}/hooks/context-mode-cache-heal.mjs\"" }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "Write",
+        "hooks": [
+          { "type": "command", "command": "\"{{NODE}}\" \"{{CLAUDE_DIR}}/hooks/redirect-new-files.mjs\"" }
+        ]
+      }
+    ]
+  }
+}

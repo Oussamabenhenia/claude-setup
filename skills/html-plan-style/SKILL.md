@@ -48,6 +48,7 @@ trust_level: human-authored
 author: operator
 provenance: manual
 quality_gate_passed: true
+disable-model-invocation: true
 ---
 
 # html-plan-style

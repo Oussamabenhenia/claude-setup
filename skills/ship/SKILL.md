@@ -23,6 +23,7 @@ triggers:
   - create a pr
   - push to main
   - deploy this
+disable-model-invocation: true
 ---
 <!-- AUTO-GENERATED from SKILL.md.tmpl — do not edit directly -->
 <!-- Regenerate: bun run gen:skill-docs -->

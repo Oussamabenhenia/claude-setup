@@ -4,6 +4,7 @@ description: Transform monolithic Terraform configurations into reusable, mainta
 metadata:
   copyright: Copyright IBM Corp. 2026
   version: "0.0.1"
+disable-model-invocation: true
 ---
 
 # Skill: Refactor Module

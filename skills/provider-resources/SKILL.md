@@ -4,6 +4,7 @@ description: Implement Terraform Provider resources and data sources using the P
 metadata:
   copyright: Copyright IBM Corp. 2026
   version: "0.0.1"
+disable-model-invocation: true
 ---
 
 # Terraform Provider Resources Implementation Guide

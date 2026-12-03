@@ -2,6 +2,7 @@
 name: quality-loop-router
 version: 1.0.0
 description: "System-wide quality enforcement for creative task pipelines. Determines Mode A (internal — full cc-loop) or Mode B (external platform — single critique pass + fix plan + approval gate). Invoked as the final step of any creative pipeline."
+disable-model-invocation: true
 ---
 
 # Quality Loop Router

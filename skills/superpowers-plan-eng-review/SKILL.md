@@ -15,6 +15,7 @@ allowed-tools:
   - AskUserQuestion
   - Bash
   - WebSearch
+disable-model-invocation: true
 ---
 
 > **DEPRECATED** — use `/plan-eng-review` instead. This skill is a legacy alias and will be removed in a future cleanup.

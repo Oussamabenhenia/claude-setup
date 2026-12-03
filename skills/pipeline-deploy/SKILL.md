@@ -2,6 +2,7 @@
 name: pipeline-deploy
 version: 1.0.0
 description: "Safe deploy pipeline — pre-deploy security and ops checks, baseline capture, deploy, post-deploy canary and benchmark verification. Chains security-critique, operations-critique, canary, benchmark, and railway-deploy/vercel-deploy into a verified deployment workflow."
+disable-model-invocation: true
 ---
 
 # Pipeline: Safe Deploy

@@ -1,0 +1,3 @@
+Source: https://github.com/gishamer/skill-ui (bundled-skills/skill-ui-cli)
+Commit: decebb1
+Installed: 2026-10-18 (manual copy; CLI installed from C:pps\skill-ui because npm package "skill-ui" is unpublished)

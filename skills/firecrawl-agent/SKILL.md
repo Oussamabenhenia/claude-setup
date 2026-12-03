@@ -1,3 +1,6 @@
+---
+disable-model-invocation: true
+---
 # Firecrawl — Agent (Autonomous AI Extraction)
 
 AI-powered autonomous extraction. The agent navigates sites and extracts structured data (takes 2–5 minutes).

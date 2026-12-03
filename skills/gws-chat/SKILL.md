@@ -1,3 +1,6 @@
+---
+disable-model-invocation: true
+---
 # Google Workspace — Chat
 
 Google Chat spaces, messages, memberships, and bot integration via `gws`.

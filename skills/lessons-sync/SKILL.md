@@ -1,6 +1,7 @@
 ---
 name: lessons-sync
 description: "Copies new entries from root lesson files (at ~/.claude/memory/lessons/{stack}.md) to the current project's nested copy (at {project}/memory/lessons/{stack}.md), appending only — never overwrites project-specific entries. Syncs all stacks or a named stack on command. Run at session start to ensure the project always has the latest root lessons, at session end to capture lessons learned during the session, or on-demand after adding a new entry to a root file. Best for engineers working across multiple projects who want centralized, consistent lessons without losing project-specific additions. Also for: onboarding new projects with existing lesson libraries, and cross-project lesson audits."
+disable-model-invocation: true
 ---
 
 # Lesson Sync — Root to Nested

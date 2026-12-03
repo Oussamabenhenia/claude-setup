@@ -2,6 +2,7 @@
 name: pipeline-content
 version: 1.0.0
 description: "Content creation pipeline — research, strategy, create, critique, humanize, knowledge capture. Chains auto-researcher, content-strategy, content-creator/copywriting/tech-writer, content-critique, humanizer, graphify, and obsidian-vault into a quality-gated content workflow."
+disable-model-invocation: true
 ---
 
 # Pipeline: Content Creation

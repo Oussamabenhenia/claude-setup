@@ -1,3 +1,6 @@
+---
+disable-model-invocation: true
+---
 # Better Auth — Best Practices
 
 Guidance for Better Auth server and client setup, database adapter configuration, session management, plugin integration, and environment variable handling.

@@ -1,3 +1,6 @@
+---
+disable-model-invocation: true
+---
 # Next.js Best Practices
 
 Apply these rules when writing or reviewing Next.js code.

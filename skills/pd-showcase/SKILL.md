@@ -7,6 +7,7 @@ description: >
   run silently in the background as usual. Invoke as /pd-showcase on, off, or
   status. State is a single marker file at ~/.claude/state/pd-showcase.flag —
   read by pd-spawn and pd-resume at spawn-time.
+disable-model-invocation: true
 ---
 
 # /pd-showcase — Demo Visibility Toggle

@@ -1,6 +1,7 @@
 ---
 name: netlify-frameworks
 description: Guide for deploying web frameworks on Netlify. Use when setting up a framework project (Vite/React, Astro, TanStack Start, Next.js, Nuxt, SvelteKit, Remix) for Netlify deployment, configuring adapters or plugins, or troubleshooting framework-specific Netlify integration. Covers what Netlify needs from each framework and how adapters handle server-side rendering.
+disable-model-invocation: true
 ---
 
 # Frameworks on Netlify
