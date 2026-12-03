@@ -23,6 +23,7 @@ author: skill-seekers
 provenance: skill-seekers
 last_updated: "2026-04-10"
 trust_level: agent-authored
+disable-model-invocation: true
 ---
 
 # delegate

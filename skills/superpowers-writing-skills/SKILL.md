@@ -10,6 +10,7 @@ description: >
   author compliance via a checklist, and defining skill types (Technique, Pattern, Reference).
   Also for: updating an existing skill after a failed eval, auditing a skill against the
   authoring checklist, and converting tribal knowledge into documented triggering conditions.
+disable-model-invocation: true
 ---
 
 

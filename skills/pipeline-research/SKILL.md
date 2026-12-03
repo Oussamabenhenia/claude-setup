@@ -11,6 +11,7 @@ description: >
   selective crawling of high-value source pages, graph-based relationship mapping, and
   persistent NotebookLM storage for future retrieval. Do NOT chain auto-researcher, firecrawl-agent,
   graphify, or notebooklm-memory separately after running this pipeline — they all run inside.
+disable-model-invocation: true
 ---
 
 # Pipeline: Research

@@ -1,3 +1,6 @@
+---
+disable-model-invocation: true
+---
 # Material 3 Skill
 
 Resource skill: Material Design 3 (M3) design system tokens and integration rules.

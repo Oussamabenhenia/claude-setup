@@ -1,3 +1,6 @@
+---
+disable-model-invocation: true
+---
 # Claimable Postgres
 
 Instant ephemeral Postgres databases — no account required. Databases expire after 72 hours unless claimed to a Neon account.

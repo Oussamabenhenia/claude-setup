@@ -1,0 +1,9 @@
+{
+  "env": {
+    "SLASH_COMMAND_TOOL_CHAR_BUDGET": "8000"
+  },
+  "enabledPlugins": {
+    "watch@claude-video": false,
+    "brag@brag": false
+  }
+}

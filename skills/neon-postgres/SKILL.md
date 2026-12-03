@@ -1,3 +1,6 @@
+---
+disable-model-invocation: true
+---
 # Neon Postgres
 
 Serverless Postgres with autoscaling, branching, instant restore, and scale-to-zero.

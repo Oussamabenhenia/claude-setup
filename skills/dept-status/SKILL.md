@@ -3,6 +3,7 @@ name: dept-status
 description: Read-only department status digest. No spawns. Shows active coords, pipelines, open issues, and incoming tasks.
 category: dept-ops
 version: 1.0.0
+disable-model-invocation: true
 ---
 
 # dept-status

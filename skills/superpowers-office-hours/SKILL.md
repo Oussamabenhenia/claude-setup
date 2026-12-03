@@ -6,6 +6,7 @@ description: >
   that expose demand reality before any code is written. No implementation. Produces a design doc.
   Use when asked "office hours", "product framing", "think about this idea", "is this a good idea",
   "validate my concept", "what should I build", "help me clarify this".
+disable-model-invocation: true
 ---
 
 > **DEPRECATED** — use `/office-hours` instead. This skill is a legacy alias and will be removed in a future cleanup.

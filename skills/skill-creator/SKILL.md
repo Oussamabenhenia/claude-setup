@@ -17,6 +17,7 @@ description: >
   recurring workflows, or build a personal skill library. Also useful for teams
   standardizing processes across projects and for onboarding new developers with
   context-rich, auto-documented skill commands.
+disable-model-invocation: true
 ---
 
 # Skill Creator — Powered by Skill Seekers

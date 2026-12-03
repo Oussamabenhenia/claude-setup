@@ -7,6 +7,7 @@ description: >
   multi-hotel support, and Filament admin dashboard. Triggers when user asks to build
   a hotel management system, PMS, guest management, room management, hotel packages,
   meal plan system, or quota tracking.
+disable-model-invocation: true
 ---
 
 # Hotel PMS Agent

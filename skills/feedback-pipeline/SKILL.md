@@ -22,6 +22,7 @@ author: agency-rooms
 provenance: agency-rooms
 last_updated: "2026-04-10"
 trust_level: agent-authored
+disable-model-invocation: true
 ---
 
 # Feedback Pipeline — Skill

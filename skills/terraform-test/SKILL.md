@@ -4,6 +4,7 @@ description: Comprehensive guide for writing and running Terraform tests. Use wh
 metadata:
   copyright: Copyright IBM Corp. 2026
   version: "0.0.2"
+disable-model-invocation: true
 ---
 
 # Terraform Test

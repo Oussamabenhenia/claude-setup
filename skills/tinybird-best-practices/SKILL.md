@@ -1,3 +1,6 @@
+---
+disable-model-invocation: true
+---
 # Tinybird Best Practices
 
 Guidance for Tinybird file formats, SQL rules, optimization patterns, and data modeling.

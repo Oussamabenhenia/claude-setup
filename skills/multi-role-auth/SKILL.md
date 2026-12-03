@@ -6,6 +6,7 @@ description: >
   middleware, permission constants, role-based route guards, and UI components.
   Triggers when user asks to add multi-role auth, role-based access, RBAC,
   admin guest customer roles, or permission guards.
+disable-model-invocation: true
 ---
 
 # Multi-Role Auth Agent

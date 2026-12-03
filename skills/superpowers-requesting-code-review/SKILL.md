@@ -4,6 +4,7 @@ description: >
   Use before merging, after completing a major feature, or when stuck — dispatch structured code
   review to catch issues before they compound. Two-pass review (Critical then Informational),
   Fix-First protocol, adversarial review that scales by diff size.
+disable-model-invocation: true
 ---
 
 # Requesting Code Review

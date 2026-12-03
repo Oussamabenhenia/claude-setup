@@ -7,6 +7,7 @@ description: |
   Key capabilities: Design system checklist (spacing, color, typography, interactive states), component patterns for layout, forms, and empty/loading states, React+TypeScript best practices, lazy loading, bundle size optimization, mobile-first responsive breakpoints, and semantic HTML with ARIA.
   Ideal user/context: Frontend engineers, designers who code, or anyone who wants UI work done right — not just assembled.
   Also for: Marketing sites needing conversion-focused layouts, design system audits, accessibility remediation, and animations for product onboarding flows.
+disable-model-invocation: true
 ---
 
 ## Relationship with `ui-ux-pro-max`

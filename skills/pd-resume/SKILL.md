@@ -5,6 +5,7 @@ description: >
   (no subagents), spawns PD coordinators with lean briefings. Invoke as
   /pd-resume all or /pd-resume [slug]. Optimized for context window efficiency:
   no recall subagents, no temp files, no embedded protocol duplication.
+disable-model-invocation: true
 ---
 
 # /pd-resume

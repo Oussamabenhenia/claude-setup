@@ -13,6 +13,7 @@ metadata:
   version: "1.0.0"
   based_on: "github:blader/humanizer@e2e92e7b4b82 (2.11.2)"
   research: "2026-09-03 NotebookLM, 83 sources"
+disable-model-invocation: true
 ---
 
 # Humanizer-Writing: write and edit so it doesn't read as AI

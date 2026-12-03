@@ -1,6 +1,7 @@
 ---
 name: netlify-db
 description: Guide for using Netlify DB (managed Neon Postgres). Use when the project needs a relational database, structured data storage, SQL queries, or data that will grow over time. Covers provisioning, raw SQL via @netlify/neon, Drizzle ORM integration, migrations, and deploy preview branching. Also covers when to use Netlify Blobs instead.
+disable-model-invocation: true
 ---
 
 # Netlify DB

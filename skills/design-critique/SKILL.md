@@ -16,6 +16,7 @@ allowed-tools:
   - mcp__plugin_figma_figma__get_design_context
   - mcp__plugin_figma_figma__get_screenshot
   - mcp__plugin_figma_figma__get_metadata
+disable-model-invocation: true
 ---
 
 ## Preamble (run first)

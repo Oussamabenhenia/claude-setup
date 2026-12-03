@@ -7,6 +7,7 @@ description: |
   Key capabilities: BANT + behavioral multiplier lead scoring (0–100, A/B/C/D tiers), a battle-tested 4-touch outbound sequence (email → LinkedIn → email → breakup), lead routing rules by territory, rep capacity, score tier, and product line, CRM stage progression criteria with evidence requirements, disqualification criteria to stop wasting time on bad-fit leads, and a per-scenario follow-up cadence table.
   Ideal user/context: Sales development reps, account executives, founders doing their own sales, and sales ops managers who want a documented, repeatable process — not just activity tracking.
   Also for: Outbound prospecting (applying the same sequence framework to cold outreach), churn and re-engagement campaigns, competitive win/loss analysis, and building a sales playbook for new hire onboarding.
+disable-model-invocation: true
 ---
 
 # Inbound Sales Skill

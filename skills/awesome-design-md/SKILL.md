@@ -29,6 +29,7 @@ aliases:
   - design-task
 author: voltagent + community
 provenance: skill-seekers + custom
+disable-model-invocation: true
 ---
 
 # Awesome Design MD

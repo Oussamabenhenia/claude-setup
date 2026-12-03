@@ -11,6 +11,7 @@ description: >
   CLAUDE.md has required fields, initializes memory directory, seeds task-store, and
   cross-checks skill-routing.md for stack-relevant anti-redundancy rules.
   Do NOT chain tech-stack profiler separately after this pipeline — it runs inside Stage 1.
+disable-model-invocation: true
 ---
 
 # Pipeline: Onboard

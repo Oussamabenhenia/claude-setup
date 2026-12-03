@@ -2,6 +2,7 @@
 name: pipeline-seo-geo-aeo
 version: 1.0.0
 description: "Standalone SEO/GEO/AEO audit pipeline — 7 stages: technical SEO, structured data, E-E-A-T, AEO, GEO, architecture, and report. Runs against a URL or content files, produces a severity-tiered report with composite score. Can be invoked standalone or as an optional deep-SEO stage within pipeline-content."
+disable-model-invocation: true
 ---
 
 # /pipeline-seo-geo-aeo — SEO/GEO/AEO Audit Pipeline

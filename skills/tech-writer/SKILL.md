@@ -18,6 +18,7 @@ description: >
   questions) for each Diátaxis mode. Also for: Contributing guides, internal tech specs,
   design documents, and product-facing release notes. Ideal for: Developers who need
   well-structured, accurate technical documentation without a dedicated writer.
+disable-model-invocation: true
 ---
 
 # Technical Writing Skill

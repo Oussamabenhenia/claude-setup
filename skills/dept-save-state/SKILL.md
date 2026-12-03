@@ -3,6 +3,7 @@ name: dept-save-state
 description: Write dept-state.md and member-roster.md at end of department session. Department-operations parallel of /save-state.
 category: dept-ops
 version: 1.0.0
+disable-model-invocation: true
 ---
 
 # dept-save-state

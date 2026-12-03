@@ -5,6 +5,7 @@ metadata:
   copyright: Copyright IBM Corp. 2026
   version: "0.1.0"
 compatibility: Requires Terraform >= 1.14 and providers with list resource support (always use latest provider version)
+disable-model-invocation: true
 ---
 
 # Terraform Search and Bulk Import

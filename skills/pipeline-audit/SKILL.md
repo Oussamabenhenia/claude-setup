@@ -2,6 +2,7 @@
 name: pipeline-audit
 version: 1.0.0
 description: "Full system audit pipeline — runs backend, security, operations, design, and product critiques in parallel, aggregates findings, validates with QA, and produces a unified audit report. Use for pre-launch reviews, periodic health checks, or compliance audits."
+disable-model-invocation: true
 ---
 
 # Pipeline: System Audit

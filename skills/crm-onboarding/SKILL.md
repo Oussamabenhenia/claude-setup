@@ -5,6 +5,7 @@ description: >
   CRM state machine (NEW→QUALIFIED→PROPOSAL→WON/LOST), 5-email drip sequence via Resend,
   Slack webhook handoff on qualification, and kanban dashboard. Triggers when user asks
   to build a CRM, lead capture, onboarding flow, lead nurture, or lead pipeline.
+disable-model-invocation: true
 ---
 
 # CRM Onboarding Agent

@@ -1,6 +1,7 @@
 ---
 name: cli-anything
 description: Turns any GUI-only software into an agent-usable CLI/REPL harness backed by the software's real engine (Blender, GIMP, LibreOffice, etc.).
+disable-model-invocation: true
 ---
 
 ## Full Role Description

@@ -16,6 +16,7 @@ description: 'Use when executing a written implementation plan in the current se
   with sequenced tasks; executing a deployment checklist with verification gates between
   steps. Also for: single-feature branch lifecycles; hotfix execution from an incident
   report plan; experiment landing from a spike doc.'
+disable-model-invocation: true
 ---
 
 # Executing Plans Skill

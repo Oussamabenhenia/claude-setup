@@ -4,6 +4,7 @@ description: Implement Terraform Provider actions using the Plugin Framework. Us
 metadata:
   copyright: Copyright IBM Corp. 2026
   version: "0.0.1"
+disable-model-invocation: true
 ---
 
 # Terraform Provider Actions Implementation Guide

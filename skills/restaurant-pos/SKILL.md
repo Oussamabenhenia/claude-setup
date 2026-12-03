@@ -5,6 +5,7 @@ description: >
   floor plan, order flow, Kitchen Display System (KDS), tip tracking, and multi-outlet support.
   Triggers when user asks to build a restaurant POS, restaurant management,
   menu management, restaurant ordering, kitchen display, or table management.
+disable-model-invocation: true
 ---
 
 # Restaurant POS Agent

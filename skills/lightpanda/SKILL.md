@@ -6,6 +6,7 @@ metadata:
   author: Pierre Tachoire
   source: "https://github.com/lightpanda-io/agent-skill"
   homepage: "https://github.com/lightpanda-io/agent-skill"
+disable-model-invocation: true
 ---
 
 # Lightpanda

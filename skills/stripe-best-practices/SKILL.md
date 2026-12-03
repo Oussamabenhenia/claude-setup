@@ -1,3 +1,6 @@
+---
+disable-model-invocation: true
+---
 # Stripe Best Practices
 
 **Latest Stripe API version: 2026-02-25.clover.** Always use the latest API version and SDK unless the user specifies otherwise.

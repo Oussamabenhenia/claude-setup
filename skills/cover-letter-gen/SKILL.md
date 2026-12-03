@@ -26,6 +26,7 @@ triggers:
   - "/cover-letter"
   - "tailor cover letter"
   - "company-specific cover letter"
+disable-model-invocation: true
 ---
 
 # Cover Letter Generator — career-ops Mode

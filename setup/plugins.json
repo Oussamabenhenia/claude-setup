@@ -1,0 +1,47 @@
+{
+  "$comment": "Plugin marketplaces and plugins that install.mjs adds with the claude CLI. export.mjs refreshes this file from the maintainer's settings.json.",
+  "marketplaces": [
+    {
+      "name": "claude-plugins-official",
+      "source": "anthropics/claude-plugins-official"
+    },
+    {
+      "name": "security-sweep-marketplace",
+      "source": "Onome-AJ/security-sweep-plugin"
+    },
+    {
+      "name": "context-mode",
+      "source": "mksglu/context-mode"
+    },
+    {
+      "name": "claude-video",
+      "source": "bradautomates/claude-video"
+    },
+    {
+      "name": "cost-guardian-marketplace",
+      "source": "Manavarya09/cost-guardian"
+    },
+    {
+      "name": "caveman",
+      "source": "JuliusBrussee/caveman"
+    },
+    {
+      "name": "ecc",
+      "source": "https://github.com/affaan-m/ECC.git"
+    },
+    {
+      "name": "brag",
+      "source": "latent-spaces/brag"
+    }
+  ],
+  "plugins": [
+    "security-sweep@security-sweep-marketplace",
+    "context-mode@context-mode",
+    "watch@claude-video",
+    "cost-guardian@cost-guardian-marketplace",
+    "caveman@caveman",
+    "ecc@ecc",
+    "playwright@claude-plugins-official",
+    "brag@brag"
+  ]
+}

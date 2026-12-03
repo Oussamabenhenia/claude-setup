@@ -5,6 +5,7 @@ description: >
   notes (login flows, selector quirks, anti-bot workarounds, form structures) that any
   browser skill can read before navigating and write after learning. Self-healing pattern:
   observe → capture → reuse across sessions. Not a tool — a shared memory protocol.
+disable-model-invocation: true
 ---
 
 # Browser Domain Skills

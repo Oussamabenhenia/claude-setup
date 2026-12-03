@@ -1,3 +1,6 @@
+---
+disable-model-invocation: true
+---
 # Better Auth — Organization
 
 Multi-tenant organization, team, and role management for Better Auth.

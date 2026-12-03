@@ -6,6 +6,7 @@ description: >
   HMAC webhook verification, refund processing, and test card setup.
   Triggers when user asks to add Paymob, integrate Egyptian payments, or build
   Paymob checkout for Egypt-focused projects.
+disable-model-invocation: true
 ---
 
 # Paymob Payment Integrator Agent

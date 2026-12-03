@@ -1,3 +1,6 @@
+---
+disable-model-invocation: true
+---
 # Firecrawl — Crawl
 
 Bulk extract content from a website. Crawls pages following links up to a depth/limit.

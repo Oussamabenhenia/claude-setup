@@ -2,6 +2,7 @@
 name: upgrade-stripe
 description: Guide for upgrading Stripe API versions and SDKs
 
+disable-model-invocation: true
 ---
 
 The latest Stripe API version is 2026-03-25.dahlia - use this version when upgrading unless the user specifies a different target version.

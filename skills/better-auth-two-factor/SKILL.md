@@ -1,3 +1,6 @@
+---
+disable-model-invocation: true
+---
 # Better Auth — Two-Factor Authentication
 
 Adds two-factor authentication via TOTP authenticator apps, email/SMS OTP codes, and backup codes.

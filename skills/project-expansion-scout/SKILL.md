@@ -20,6 +20,7 @@ description: >
   Also for surfacing expansion opportunities in adjacent markets, feeding an
   automated strategic pipeline into executive planning, and providing early warning
   signals when a project's current scope is underrunning.
+disable-model-invocation: true
 ---
 
 # Project Expansion Scout

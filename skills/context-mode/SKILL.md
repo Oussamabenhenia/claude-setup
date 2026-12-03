@@ -14,6 +14,7 @@ description: |
   codebases; running multi-step debugging workflows that produce verbose output; any task where
   context window preservation is critical. Also for: batch operations over large project directories;
   running analysis across many files without consuming context space.
+disable-model-invocation: true
 ---
 
 # context-mode

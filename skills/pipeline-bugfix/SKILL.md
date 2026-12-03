@@ -2,6 +2,7 @@
 name: pipeline-bugfix
 version: 1.0.0
 description: "Bug fix pipeline — investigate root cause, apply fix with scope lock, critique, QA verification, ship. Chains investigate, guard, verification, critique skills, qa-only, and ship into a disciplined fix workflow."
+disable-model-invocation: true
 ---
 
 # Pipeline: Bug Fix

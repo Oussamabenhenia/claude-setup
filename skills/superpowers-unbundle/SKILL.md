@@ -16,6 +16,7 @@ allowed-tools:
   - Glob
   - Bash
   - AskUserQuestion
+disable-model-invocation: true
 ---
 
 

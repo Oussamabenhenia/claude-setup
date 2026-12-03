@@ -18,6 +18,7 @@ description: >
   Ideal for project setup, team onboarding, and keeping multiple projects aligned
   with evolving skill library standards. Also useful for gap analysis (which
   skills exist in the library but aren't applied here yet).
+disable-model-invocation: true
 ---
 
 # Skill Import — Import Library Skills into Project CLAUDE.md Files

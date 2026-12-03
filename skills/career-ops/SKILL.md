@@ -5,6 +5,7 @@ description: >
 user_invocable: true
 args: mode
 argument-hint: "[scan | oferta | pdf | tracker | pipeline | batch | patterns | deep | apply | contacto | ofertas | training | project | interview-prep]"
+disable-model-invocation: true
 ---
 
 # career-ops -- AI Job Search Command Center

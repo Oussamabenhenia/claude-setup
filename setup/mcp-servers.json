@@ -1,0 +1,73 @@
+{
+  "$comment": [
+    "MCP servers that install.mjs registers at user scope with `claude mcp add`.",
+    "No secret is stored here. A value written as ${NAME} is read from the environment variable NAME when the installer runs; if it is empty, the header or argument that uses it is left out (when 'optionalSecret' is true) or the installer asks for it.",
+    "Playwright and context-mode are not listed: they come with their plugins (see plugins.json). Claude Docs and other claude.ai connectors come with each person's own claude.ai login."
+  ],
+  "servers": [
+    {
+      "name": "context7",
+      "group": "core",
+      "description": "Current library and API documentation (used by rules/documentation-verification.md).",
+      "transport": "http",
+      "url": "https://mcp.context7.com/mcp",
+      "headers": { "Authorization": "Bearer ${CONTEXT7_API_KEY}" },
+      "optionalSecret": true,
+      "note": "Works without a key (rate-limited by IP). For a higher limit, create a key at https://context7.com and set CONTEXT7_API_KEY before running the installer."
+    },
+    {
+      "name": "openscreen",
+      "group": "optional",
+      "description": "Screen recording and video editing (used by the openscreen-demo skill).",
+      "transport": "stdio",
+      "command": "openscreen",
+      "args": ["mcp"],
+      "requiresOnPath": "openscreen",
+      "note": "Install the OpenScreen desktop app first; its `openscreen` command must be on PATH."
+    },
+    {
+      "name": "higgsfield",
+      "group": "optional",
+      "description": "AI image and video generation.",
+      "transport": "http",
+      "url": "https://mcp.higgsfield.ai/mcp",
+      "note": "After install, run /mcp in Claude Code and sign in to your own Higgsfield account. Generation can spend paid credits."
+    },
+    {
+      "name": "codesight",
+      "group": "optional",
+      "description": "Codebase map and code search.",
+      "transport": "stdio",
+      "command": "npx",
+      "args": ["-y", "codesight@1.19.0", "--mcp"]
+    },
+    {
+      "name": "graphify",
+      "group": "optional",
+      "description": "Query a graphify knowledge graph (graph.json) built with the graphify skill.",
+      "transport": "stdio",
+      "command": "${PYTHON}",
+      "args": ["-m", "graphify.serve", "${GRAPHIFY_GRAPH}"],
+      "askFor": {
+        "GRAPHIFY_GRAPH": "Path to a graphify graph.json (build one with the /graphify skill; leave empty to skip graphify)"
+      },
+      "note": "Needs Python with the graphifyy package: python -m pip install graphifyy"
+    },
+    {
+      "name": "whatsapp",
+      "group": "optional",
+      "description": "WhatsApp bridge (send and read messages from your own WhatsApp account).",
+      "transport": "stdio",
+      "command": "npx",
+      "args": ["-y", "@sjawhar/whatsapp-mcp"],
+      "note": "On first use it shows a QR code: link it with your own phone. It can read your chats, so install it only if you want that."
+    },
+    {
+      "name": "motionsites",
+      "group": "optional",
+      "description": "motionsites remote MCP server (hosted as a Supabase Edge Function). No skill in this repo depends on it.",
+      "transport": "http",
+      "url": "https://xgdzyqfalbibzelpdpvr.supabase.co/functions/v1/mcp"
+    }
+  ]
+}

@@ -6,6 +6,7 @@ description: >
   sensitive data. Chief Security Officer — 15-phase security audit covering attack surface,
   secrets archaeology, dependency supply chain, CI/CD, LLM security, skill supply chain,
   OWASP Top 10, and STRIDE threat modeling.
+disable-model-invocation: true
 ---
 
 > **DEPRECATED** — use `/cso` instead. This skill is a legacy alias and will be removed in a future cleanup.

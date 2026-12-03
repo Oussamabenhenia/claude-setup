@@ -2,6 +2,7 @@
 name: extract-design
 description: "Extract the full design language from any website URL. Produces 8 output files including AI-optimized markdown, visual HTML preview, Tailwind config, React theme, shadcn/ui theme, Figma variables, W3C design tokens, and CSS variables. Also runs WCAG accessibility scoring. Use when user says 'extract design', 'get design system', 'design language', 'design tokens', 'what colors/fonts does this site use', or '/extract-design'."
 allowed-tools: Bash, Read, Write, Glob
+disable-model-invocation: true
 ---
 
 # Extract Design Language

@@ -16,6 +16,7 @@ description: >
   leads who want a concise team activity snapshot without logging into each room.
   Also useful for async standup replacements and for feeding into external dashboards
   or AI summarization pipelines.
+disable-model-invocation: true
 ---
 
 # RoomManager Digest — 12-Hour Dept Head Report

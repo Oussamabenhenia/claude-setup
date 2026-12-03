@@ -2,6 +2,7 @@
 name: seo-aeo-best-practices
 version: 1.0.0
 description: "SEO, GEO, and AEO best practices knowledge base — 9 on-demand reference files covering technical SEO (metadata, sitemaps, CWV, hreflang, AI crawlers), structured data (JSON-LD templates for Article/FAQ/HowTo/Organization/Product/Breadcrumb/Person/Event), E-E-A-T principles (Quality Rater signals + implementation), AEO (featured snippets, PAA, voice search, knowledge panels, extraction zones), GEO (AI citation optimization, entity authority, platform-specific for ChatGPT/Perplexity/Claude/Gemini, measurement tools), content architecture (pillar/cluster, internal linking, topical authority), an integration checklist for content-critique scoring, a content production guideline (BLUF writing, extraction zones, question headings, quantitative claims, GEO rules), and a website metadata spec (copy-paste-ready title/OG/Twitter/canonical/hreflang/sitemap/robots.txt/all JSON-LD templates/CWV/URL structure). Use when implementing page SEO, schema markup, international SEO, AI-overview readiness, improving content for Google/ChatGPT/Perplexity/Claude/Gemini, auditing content for the SEO & Value critique dimension, or building any production website."
+disable-model-invocation: true
 ---
 
 # SEO, GEO & AEO Best Practices

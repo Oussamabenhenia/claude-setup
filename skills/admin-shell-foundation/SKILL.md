@@ -7,6 +7,7 @@ description: >
   restaurant-pos, crm-onboarding) consume this as a shared foundation.
   Triggers when building any admin dashboard — the layout wrapper that goes
   around every admin page.
+disable-model-invocation: true
 ---
 
 # Admin Shell Foundation

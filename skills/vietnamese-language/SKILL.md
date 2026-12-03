@@ -11,6 +11,7 @@ description: >
   (power words, hooks, CTAs, tone registers), marketing suite (funnel strategy, KPIs, ad
   templates), or proofreader/SKILL.md (grammar rules, tone mark errors). Load this when the
   task requires deep Vietnamese cultural/linguistic context beyond surface-level platform specs.
+disable-model-invocation: true
 ---
 
 # Vietnamese Language Knowledge Base

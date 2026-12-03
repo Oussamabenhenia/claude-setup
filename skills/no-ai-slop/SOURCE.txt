@@ -1,0 +1,3 @@
+Source: https://github.com/claudiusararu/unslop-ui-skill
+Commit: f954aaf
+Installed: 2026-10-18 (manual copy; TELLS.md, examples/ and LICENSE copied from repo root so the relative references in SKILL.md resolve)

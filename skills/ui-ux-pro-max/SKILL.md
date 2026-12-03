@@ -21,6 +21,7 @@ description: >
   and AI products. Also for: Design consultation, accessibility audits, design
   token setup. Ideal for: Developers who need quality UI without a dedicated designer,
   or designers wanting a structured hand-off spec.
+disable-model-invocation: true
 ---
 
 # UI UX Pro Max
